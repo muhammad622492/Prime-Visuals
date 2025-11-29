@@ -1,0 +1,113 @@
+Create a fully professional, modern, and visually striking portfolio website for a graphic designer brand called “Prime Visuals”.
+
+The website should be clean, aesthetic, mobile-responsive, and easy to navigate, focusing solely on the designer’s graphic design skills, while also including advanced SEO optimization to maximize search engine ranking.
+
+Pages / Sections
+
+Home / Hero
+
+Bold hero section with tagline: “Design That Looks Expensive.”
+
+Showcase 3–5 of your best designs immediately.
+
+Include a clear call-to-action button: “Hire Me” or “Contact Now.”
+
+Portfolio
+
+Categorize work: Logos, Branding, Social Media Posts, Posters/Flyers.
+
+Display high-quality images with hover effects or lightbox for zoom.
+
+Optional short description for each project: what was done and result for client.
+
+Services / Packages
+
+Clearly list services you offer:
+
+Logo Design
+
+Branding Kit
+
+Social Media Posts
+
+Posters / Flyers
+
+Add packages (Starter / Business / Premium) with pricing.
+
+Include a short benefit-focused description for each package.
+
+About Me
+
+Short professional introduction.
+
+Describe your style, expertise, and approach to design.
+
+Add a professional photo or illustration of yourself.
+
+Contact / Hire Me
+
+WhatsApp link and email button.
+
+Optional simple form: Name, Email, Message.
+
+Clear CTA like “Let’s work together!”
+
+Design Requirements
+
+Clean, minimalist, premium look.
+
+Smooth animations and hover effects where applicable.
+
+Include a 0.5-second professional loader on page refresh or when navigating to another page.
+
+Loader should be authentic, match the website style, and not transparent.
+
+Consistent color palette (black, white, gold, or accent colors).
+
+Modern typography: Poppins, Inter, or Montserrat.
+
+Fully mobile responsive.
+
+Focus on visual impact, letting designs shine.
+
+Advanced SEO Requirements
+
+Meta titles and descriptions for every page.
+
+Optimized headings (H1, H2) and alt text for all images.
+
+Canonical tags and clean URL structure.
+
+Sitemap.xml and robots.txt.
+
+OpenGraph + Twitter meta tags for social sharing.
+
+Schema markup (ProfilePage, LocalBusiness).
+
+Image optimization and lazy loading.
+
+Blog-ready structure for future SEO content (optional).
+
+Content Requirements
+
+Professional, confident tone.
+
+Benefit-driven copy: focus on how your designs help businesses look premium and attract clients.
+
+Include clear CTA buttons on every page.
+
+Deliverables
+
+Fully functional website layout.
+
+All pages linked and easy to navigate.
+
+Placeholder images ready to replace with your designs.
+
+Simple drag-and-drop ready so no coding knowledge is required.
+
+0.5-second professional loader implemented.
+
+Advanced SEO implemented for high search engine ranking.
+
+PROMPT END
